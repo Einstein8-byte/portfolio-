@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ogbuehi Victor Chukwuemeka | Cybersecurity & Network Security</title>
+<meta name="claude:search" content="Personal portfolio of Ogbuehi Victor Chukwuemeka, an aspiring cybersecurity and network security engineer in Lagos, Nigeria. Visitors read about his Zero Trust Architecture project, security labs, skills, certifications and contact links. Dark design with mint green accents, a terminal panel and a subtle animated network background.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#060d0b;--panel:#0c1714;--line:#1f332b;--text:#e6f2ec;--muted:#9db3a8;--blue:#4ade80;--cyan:#86efac;--ok:#34d399;--warn:#fbbf24;
+--head:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;--body:'Inter','Segoe UI',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;
+color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--cyan)}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px;border-radius:4px}
+#net{position:fixed;inset:0;width:100%;height:100%;z-index:0;opacity:.55;pointer-events:none}
+header,main,footer{position:relative;z-index:1}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(6,13,11,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
+nav b{font:700 1rem var(--head);white-space:nowrap}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;overflow-x:auto;scrollbar-width:none}
+nav ul a{color:var(--muted);text-decoration:none;font-size:.88rem;white-space:nowrap}
+nav ul a:hover{color:var(--text)}
+h1,h2,h3{font-family:var(--head);line-height:1.12;margin:0}
+section{padding:72px 0}
+nav ul a[aria-current]{color:var(--cyan)}
+h2{font-size:clamp(1.6rem,4vw,2.2rem);margin-bottom:10px}
+.lead{color:var(--muted);max-width:62ch;margin:0 0 32px}
+.hero{padding:72px 0 56px}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+h1{font-size:clamp(2.2rem,6.4vw,4rem);letter-spacing:-.02em}
+.headline{font:500 .95rem var(--mono);color:var(--cyan);margin:16px 0}
+.hero p{color:var(--muted);max-width:56ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:8px;font-weight:500;text-decoration:none;border:1px solid var(--line);color:var(--text);transition:border-color .2s,background .2s}
+.btn:hover{border-color:var(--cyan)}
+.btn.pri{background:var(--blue);border-color:var(--blue);color:#04130b}
+.btn.pri:hover{background:#86efac}
+.term{background:#040a08;border:1px solid var(--line);border-radius:10px;font:400 .8rem/1.7 var(--mono);overflow:hidden}
+.term .bar{display:flex;gap:6px;padding:10px 12px;border-bottom:1px solid var(--line);color:var(--muted)}
+.term .bar i{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.term pre{margin:0;padding:14px 16px;white-space:pre-wrap;overflow-x:auto;min-height:15.5em}
+.p{color:var(--cyan)}.m{color:var(--muted)}.g{color:var(--ok)}.r{color:#f87171}
+.cursor{display:inline-block;width:8px;height:1em;background:var(--cyan);vertical-align:-2px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.facts{list-style:none;margin:0;padding:0;font-size:.95rem}
+.facts li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.facts span{color:var(--muted);min-width:96px;font-family:var(--mono);font-size:.8rem;padding-top:2px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px}
+.card h3{font-size:1.05rem;margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.tags li{font:400 .75rem var(--mono);padding:3px 9px;border:1px solid var(--line);border-radius:999px;color:var(--text);background:#08130f}
+.flag{border-color:#2f6b4f;background:linear-gradient(180deg,#0e2219,var(--panel));margin-bottom:16px}
+.flag h3{font-size:1.5rem;margin-bottom:6px}
+.pill{display:inline-block;font:500 .72rem var(--mono);padding:3px 10px;border-radius:999px;background:rgba(134,239,172,.12);color:var(--cyan);margin-bottom:12px}
+.card p{color:var(--muted);margin:0 0 14px}
+.status{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.status li{display:flex;gap:10px;align-items:baseline;font-size:.92rem}
+.chip{font:500 .7rem var(--mono);padding:2px 8px;border-radius:4px;white-space:nowrap}
+.chip.done{background:rgba(52,211,153,.14);color:var(--ok)}
+.chip.part{background:rgba(251,191,36,.14);color:var(--warn)}
+.chip.plan{background:rgba(143,163,194,.16);color:var(--muted)}
+.legend{font-size:.8rem;color:var(--muted);margin:14px 0 0}
+details{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+summary{cursor:pointer;color:var(--cyan);font-size:.9rem;min-height:32px}
+details p{margin:10px 0 0;font-size:.92rem}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.links{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px;font-size:.9rem}
+.tl{border-left:1px solid var(--line);padding-left:20px;display:grid;gap:26px}
+.tl article{position:relative}
+.tl article::before{content:"";position:absolute;left:-25px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--cyan)}
+.tl h3{font-size:1.1rem}
+.when{font:400 .8rem var(--mono);color:var(--muted)}
+.contact a.big{display:block;padding:16px 0;border-bottom:1px solid var(--line);color:var(--text);text-decoration:none;font:500 1.1rem var(--head)}
+.contact a.big:hover{color:var(--cyan)}
+.contact a.big small{display:block;color:var(--muted);font:400 .78rem var(--mono)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.85rem}
+@media(max-width:800px){.hero .grid,.cols{grid-template-columns:1fr}section{padding:52px 0}nav b{display:none}}
+.btn.pri:hover{box-shadow:0 0 0 4px rgba(74,222,128,.25)}
+#prog{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));z-index:10}
+.hero{position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(600px 300px at 80% 10%,rgba(74,222,128,.22),transparent 70%),radial-gradient(500px 260px at 10% 90%,rgba(134,239,172,.10),transparent 70%),linear-gradient(rgba(31,51,43,.4) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(31,51,43,.4) 1px,transparent 1px) 0 0/48px 48px;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}
+.card{position:relative;overflow:hidden;transition:transform .25s,border-color .25s}
+.card::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(134,239,172,.10),transparent 60%)}
+.card:hover{transform:translateY(-3px);border-color:#2f6b4f}
+.card:hover::after{opacity:1}
+.flow{display:flex;align-items:center;margin:18px 0 6px;overflow-x:auto;padding-bottom:6px}
+.flow span{font:500 .75rem var(--mono);padding:8px 12px;border:1px solid #2f6b4f;border-radius:6px;background:#08130f;white-space:nowrap}
+.flow i{flex:0 0 28px;height:2px;background:linear-gradient(90deg,var(--line),var(--cyan),var(--line));background-size:200% 100%;animation:pk 2.4s linear infinite}
+@keyframes pk{to{background-position:-200% 0}}
+@keyframes up{from{opacity:0;transform:translateY(20px)}}
+@keyframes shine{to{background-position:200% 0}}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes scan{from{top:-15%}to{top:110%}}
+@keyframes drift{to{transform:translate(-70px,50px) scale(1.2)}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s var(--d,0s),transform .7s var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:no-preference){
+h1{background:linear-gradient(90deg,#fff 0%,#b9f5d0 25%,#fff 50%,#b9f5d0 75%,#fff 100%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:up .8s both,shine 7s linear 1s infinite}
+.hero .headline{animation:up .8s .15s both}
+.hero p{animation:up .8s .3s both}
+.hero .btns{animation:up .8s .45s both}
+.term{position:relative;animation:up .9s .3s both,bob 6s ease-in-out 1.3s infinite}
+.term::after{content:"";position:absolute;left:0;right:0;height:60px;background:linear-gradient(transparent,rgba(134,239,172,.09),transparent);animation:scan 5s linear infinite;pointer-events:none}
+.hero::after{content:"";position:absolute;width:380px;height:380px;right:-80px;top:-100px;border-radius:50%;background:radial-gradient(circle,rgba(74,222,128,.28),transparent 70%);z-index:-1;animation:drift 12s ease-in-out infinite alternate;pointer-events:none}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cursor{animation:none}.flow i{animation:none}.card{transition:none}}
+</style>
+</head>
+<body>
+<canvas id="net" aria-hidden="true"></canvas>
+<nav aria-label="Main"><div class="wrap"><b>O. V. Chukwuemeka</b>
+<ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#credentials">Credentials</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="hero view" id="home"><div class="wrap grid">
+<div>
+<h1>Ogbuehi Victor Chukwuemeka</h1>
+<p class="headline">Cybersecurity | Network Security | Zero Trust Architecture</p>
+<p>I build, secure, and explore modern network infrastructures through hands-on cybersecurity projects, practical security labs, and continuous technical learning.</p>
+<div class="btns"><a class="btn pri" href="#projects">View projects</a><a class="btn" data-link="github" href="#contact">GitHub</a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+<div class="term" role="img" aria-label="Terminal showing a default-deny Zero Trust policy check">
+<div class="bar"><i></i><i></i><i></i><span>&nbsp;zero-trust@lab</span></div>
+<pre id="term"></pre></div>
+</div></header>
+
+<main>
+<section id="about" class="view"><div class="wrap">
+<h2>About</h2>
+<div class="cols">
+<div><p class="lead" style="margin-bottom:16px">I'm a Lagos-based professional moving into cybersecurity and network security from a background in IT support and computer operations. I like understanding how systems work, finding where they are weak, and putting practical controls in place.</p>
+<p class="lead">My direction is cybersecurity engineering: secure network design, Linux and container infrastructure, and applying Zero Trust principles in working lab environments.</p></div>
+<ul class="facts">
+<li><span>location</span>Lagos, Nigeria</li>
+<li><span>focus</span>Network security, Zero Trust, Kubernetes security</li>
+<li><span>background</span>IT support, network technician, computer operations</li>
+<li><span>degree</span>B.Sc. Food Science and Technology, UNN</li>
+</ul></div></div></section>
+
+<section id="skills" class="view"><div class="wrap">
+<h2>Technical skills</h2><p class="lead">Grouped by what I use them for.</p>
+<div class="skills" id="skillGrid"></div></div></section>
+
+<section id="projects" class="view"><div class="wrap">
+<h2>Featured projects</h2><p class="lead">The Zero Trust project is my flagship. Each project below describes what was built in a lab setting.</p>
+<div id="flagship"></div>
+<div class="pgrid" id="projGrid"></div></div></section>
+
+<section id="experience" class="view"><div class="wrap">
+<h2>Practical experience</h2>
+<p class="lead">Hands-on lab work and infrastructure practice, alongside professional IT roles.</p>
+<div class="cols">
+<div><h3 style="margin-bottom:14px">Lab and infrastructure work</h3>
+<ul class="tags" id="labTags"></ul>
+<p class="lead" style="margin-top:16px">Deploying and breaking virtual machines, configuring Linux and Windows systems, running containers and clusters, and troubleshooting networks end to end.</p></div>
+<div><h3 style="margin-bottom:14px">Work history</h3>
+<div class="tl">
+<article><h3>IT Support &amp; Network Technician</h3><div class="when">Premier Fountain Schools · Oct 2025 – Aug 2026</div><p class="lead" style="margin:6px 0 0">Technical troubleshooting, Windows configuration, password resets and access control.</p></article>
+<article><h3>Computer Operations Assistant</h3><div class="when">Seunson Computers · Sep 2023 – Jan 2025</div><p class="lead" style="margin:6px 0 0">Computer operations, software installation and day-to-day technical support.</p></article>
+</div></div></div></div></section>
+
+<section id="credentials" class="view"><div class="wrap">
+<h2>Education and certifications</h2><p class="lead">Formal education and completed certification.</p>
+<div class="skills">
+<div class="card"><h3>B.Sc. Food Science and Technology</h3><p style="margin:0">University of Nigeria, Nsukka</p></div>
+<div class="card"><h3>Bincom Academy: Cybersecurity</h3><p style="margin:0 0 10px">2026</p><span class="chip done">Completed</span></div>
+</div></div></section>
+
+<section id="contact" class="contact view"><div class="wrap">
+<h2>Contact</h2><p class="lead">Open to entry-level cybersecurity and network security opportunities, and to conversations about lab work.</p>
+<div style="max-width:520px" id="contactList"></div></div></section>
+</main>
+<footer><div class="wrap">© 2026 Ogbuehi Victor Chukwuemeka · Lagos, Nigeria</div></footer>
+
+<script>
+/* ===== EDIT HERE: links and content ===== */
+const LINKS={
+  github:"https://github.com/einstein8-byte",
+  linkedin:"https://linkedin.com/in/ogbuehi-victor-14242921a",
+  email:"mailto:vickyflmeseu@gmail.com"
+};
+const REPO=LINKS.github+"/zero-trust-architecture-project";
+/* status: "done" | "part" | "plan"  — set honestly per component */
+const ZT=[
+ ["WireGuard VPN: encrypted links between network peers","done"],
+ ["K3s Kubernetes: containerized workloads","done"],
+ ["Cilium eBPF: network microsegmentation","done"],
+ ["Suricata IDS/IPS: traffic monitoring and detection","done"],
+ ["Python automation: automated threat blocking","done"]
+];
+const SKILLS={
+ "Networking":["TCP/IP","DNS","DHCP","IP addressing","Network troubleshooting","VPNs","Network segmentation"],
+ "Cybersecurity":["Network security","Vulnerability assessment","Pen-testing fundamentals","IDS/IPS","Honeypots","Security monitoring","Incident response fundamentals"],
+ "Infrastructure":["Linux","Windows","Docker","Kubernetes / K3s","VirtualBox"],
+ "Security tools":["Nmap","Wireshark","Metasploit","Gobuster","Suricata","Cilium","WireGuard"],
+ "Programming and automation":["Python fundamentals","Bash","Security automation"]
+};
+const PROJECTS=[
+ {t:"Network Attack Detection and Reporting",d:"A lab where I simulated network attacks, captured the suspicious activity, analysed the traffic and documented what I found.",tech:["Kali Linux","Ubuntu Server","Cowrie honeypot","Nmap","Wireshark"],more:"Attacks were run from Kali against an Ubuntu Server hosting a Cowrie honeypot. Wireshark captures and honeypot logs were used to analyse each event and write up findings."},
+ {t:"Web Application Security Testing",d:"A lab that deploys a deliberately vulnerable web app, tests it, and then adds protection in front of it.",tech:["DVWA","Kali Linux","Metasploit","Gobuster","Apache","ModSecurity WAF","MariaDB"],more:"DVWA ran on Apache with MariaDB. I explored vulnerabilities with Kali tools, then configured ModSecurity as a web application firewall."},
+ {t:"Linux and IT Infrastructure",d:"Everyday practice building and troubleshooting systems across Linux and Windows.",tech:["Ubuntu","Kali Linux","VirtualBox","Windows admin","Docker","Kubernetes","Networking"],more:"Covers virtual machine setup, system configuration, containers, and network troubleshooting."}
+];
+const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!==undefined)e.innerHTML=h;return e};
+const tags=a=>'<ul class="tags">'+a.map(x=>`<li>${x}</li>`).join("")+'</ul>';
+const LABEL={done:"Completed",part:"Partial",plan:"Planned"};
+
+document.querySelectorAll("[data-link]").forEach(a=>a.href=LINKS[a.dataset.link]);
+
+const sg=document.getElementById("skillGrid");
+for(const k in SKILLS){const c=el("div","card",`<h3>${k}</h3>${tags(SKILLS[k])}`);sg.append(c)}
+
+document.getElementById("flagship").append(el("div","card flag",`
+<span class="pill">Flagship project</span>
+<h3>Zero Trust Network Architecture</h3>
+<p>A lab environment built around "never trust, always verify": secure peer connections, segmented workloads, traffic monitoring and automated response.</p>
+${tags(["WireGuard","Kubernetes / K3s","Cilium eBPF","Microsegmentation","Suricata IDS/IPS","Python","Docker","Linux"])}
+<div class="flow" role="img" aria-label="Traffic path: peer, WireGuard, Cilium policy, Suricata inspection, workload"><span>Peer</span><i></i><span>WireGuard</span><i></i><span>Cilium policy</span><i></i><span>Suricata</span><i></i><span>Workload</span></div>
+<ul class="status">${ZT.map(z=>`<li><span class="chip ${z[1]}">${LABEL[z[1]]}</span>${z[0]}</li>`).join("")}</ul>
+<p class="legend">All components are implemented. Configuration files and evidence are in the repository.</p>
+<details><summary>Implementation details</summary><p>WireGuard connects the peers, K3s runs the containerized workloads, Cilium enforces policy between pods using eBPF, and Suricata watches traffic for suspicious activity. A Python script is meant to turn detections into automatic blocks. Configuration files, notes and evidence live in the repository.</p></details>
+<div class="links"><a href="${REPO}" target="_blank" rel="noopener">View repository on GitHub</a><a href="${REPO}#readme" target="_blank" rel="noopener">Read the documentation</a></div>`));
+
+const pg=document.getElementById("projGrid");
+PROJECTS.forEach(p=>pg.append(el("div","card",`<h3>${p.t}</h3><p>${p.d}</p>${tags(p.tech)}<details><summary>What I did</summary><p>${p.more}</p></details><div class="links"><a href="${LINKS.github}?tab=repositories" target="_blank" rel="noopener">GitHub repositories</a></div>`)));
+
+document.getElementById("labTags").innerHTML=["Kali Linux","Ubuntu Server","VirtualBox","Docker","Kubernetes","Windows administration","Network troubleshooting","System configuration"].map(x=>`<li>${x}</li>`).join("");
+
+document.getElementById("contactList").innerHTML=
+ `<a class="big" href="${LINKS.email}">Email<small>${LINKS.email.replace("mailto:","")}</small></a>`+
+ `<a class="big" href="${LINKS.linkedin}" target="_blank" rel="noopener">LinkedIn<small>${LINKS.linkedin.replace(/^https:\/\/(www\.)?/,"")}</small></a>`+
+ `<a class="big" href="${LINKS.github}" target="_blank" rel="noopener">GitHub<small>${LINKS.github.replace("https://","")}</small></a>`;
+
+/* hero terminal */
+const lines=[
+ ['<span class="p">$</span> cilium policy default','deny-all ingress, egress'],
+ ['<span class="p">$</span> wg show wg0 peers','<span class="g">peer authenticated</span>'],
+ ['<span class="p">$</span> curl pod-a → pod-b','<span class="r">blocked</span> <span class="m">(no policy)</span>'],
+ ['<span class="p">$</span> apply allow pod-a → pod-b:443','<span class="g">allowed</span> <span class="m">(explicit rule)</span>']
+];
+const t=document.getElementById("term");const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const render=n=>{t.innerHTML=lines.slice(0,n).map(l=>l[0]+"\n  <span class='m'>"+l[1]+"</span>").join("\n")+(n<lines.length?"":"\n")+'<span class="cursor"></span>'};
+if(reduce)render(lines.length);else{let i=0;render(0);setInterval(()=>{i=i>=lines.length+3?0:i+1;render(Math.min(i,lines.length))},900)}
+
+/* subtle network background */
+const cv=document.getElementById("net"),cx=cv.getContext("2d");let W,H,pts=[];const pk=[];
+function size(){W=cv.width=innerWidth;H=cv.height=innerHeight;const n=Math.min(48,Math.floor(W*H/26000));pts=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25}))}
+function draw(){cx.clearRect(0,0,W,H);
+ for(const p of pts){if(!reduce){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}}
+ for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const a=pts[i],b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<150){cx.strokeStyle="rgba(74,222,128,"+(.28*(1-d/150))+")";cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}
+ cx.fillStyle="rgba(134,239,172,.7)";for(const p of pts){cx.beginPath();cx.arc(p.x,p.y,1.6,0,6.3);cx.fill()}
+ if(!reduce){if(Math.random()<.05&&pts.length>1){const a=pts[Math.random()*pts.length|0],b=pts[Math.random()*pts.length|0];if(a!==b&&Math.hypot(a.x-b.x,a.y-b.y)<150)pk.push({a,b,t:0})}
+ for(let i=pk.length-1;i>=0;i--){const q=pk[i];q.t+=.02;if(q.t>=1){pk.splice(i,1);continue}const x=q.a.x+(q.b.x-q.a.x)*q.t,y=q.a.y+(q.b.y-q.a.y)*q.t;cx.fillStyle="#86efac";cx.beginPath();cx.arc(x,y,2.4,0,6.3);cx.fill()}
+ requestAnimationFrame(draw)}}
+size();draw();addEventListener("resize",()=>{size();if(reduce)draw()});
+
+/* scroll progress, active menu link, card spotlight */
+const prog=document.createElement("div");prog.id="prog";document.body.prepend(prog);
+const links=[...document.querySelectorAll("nav ul a")];const secs=links.map(a=>document.querySelector(a.getAttribute("href")));
+function spy(){const h=document.documentElement;prog.style.width=(scrollY/Math.max(1,h.scrollHeight-innerHeight)*100)+"%";let cur=0;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<innerHeight*.35)cur=i});links.forEach((a,i)=>i===cur?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current"))}
+addEventListener("scroll",spy,{passive:true});spy();
+document.addEventListener("pointermove",e=>{const c=e.target.closest&&e.target.closest(".card");if(c){const r=c.getBoundingClientRect();c.style.setProperty("--mx",e.clientX-r.left+"px");c.style.setProperty("--my",e.clientY-r.top+"px")}});
+
+/* reveal on scroll */
+if(!reduce&&"IntersectionObserver" in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add("in");io.unobserve(t);setTimeout(()=>{t.classList.remove("rv","in");t.style.removeProperty("--d")},1400)}}),{threshold:.12});
+ document.querySelectorAll("section h2,section .lead,.card,.tl article,.facts li,.contact a.big").forEach(t=>{const s=[...t.parentElement.children].indexOf(t);t.style.setProperty("--d",(s%6)*.08+"s");t.classList.add("rv");io.observe(t)})}
+
+
+</script>
+</body>
+</html>
